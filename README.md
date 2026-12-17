@@ -2,7 +2,9 @@
 
 A medieval Halloween romance. The dead have risen, lovesick and lost, and only your knight's blade can set their hearts free.
 
-**Play:** open `index.html` in any modern browser. Nothing to install.
+**▶ Play online:** https://303rhousos.github.io/hearts-and-graves/
+
+You can also open `index.html` in any modern browser. Nothing to install.
 
 ## Features
 - **3 difficulties**: Squire (easy), Knight (normal), Paladin (hard)
